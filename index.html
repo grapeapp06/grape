@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0717">
+  <meta name="color-scheme" content="dark">
+  <title>Grape · voz, vídeo e tela na sua rede</title>
+  <meta name="description" content="Grape reúne voz, vídeo, compartilhamento de tela e chat em salas na sua rede local ou na Radmin VPN.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grape · voz, vídeo e tela na sua rede">
+  <meta property="og:description" content="Grape reúne voz, vídeo, compartilhamento de tela e chat em salas na sua rede local ou na Radmin VPN.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains("site-ready")) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <nav class="site-nav" aria-label="Navegação principal" data-i18n-aria-label="navLabel">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#sobre" data-i18n="navAbout">Sobre</a></li>
+          <li><a class="site-nav__link" href="#telas" data-i18n="navScreens">Prévia</a></li>
+          <li><a class="site-nav__link" href="#baixar" data-i18n="navDownload">Baixar</a></li>
+        </ul>
+      </nav>
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Mudar para inglês (EN)" title="Mudar para inglês (EN)" data-i18n-aria-label="langLabel" data-i18n-title="langLabel">
+        <span id="lang-code">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="hero-title" data-reveal>
+          <img class="hero__logo" src="assets/logo-grape.png" alt="" width="76" height="74">
+          <span>Grape</span>
+        </h1>
+        <p class="hero__statement" data-reveal data-delay="1" data-i18n="statement">Sua sala,<br>na sua rede.</p>
+        <p class="hero__lead" data-reveal data-delay="2" data-i18n="lead">Voz, vídeo, tela e chat para grupos pequenos. O anfitrião abre o Grape no próprio computador; os convidados entram pelo navegador, na mesma rede local ou pela Radmin VPN.</p>
+        <div class="hero__actions" data-reveal data-delay="3">
+          <a class="button" href="https://github.com/kauap06/grape/releases/download/v1.0.7/Grape.exe" download aria-label="Baixar para Windows (Grape 1.0.7)" data-i18n-aria-label="downloadLabel">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10"/><path d="m8 10 4 4 4-4"/><path d="M5 19h14"/></svg>
+            <span data-i18n="downloadButton">Baixar para Windows</span>
+          </a>
+          <a class="link-arrow" href="https://github.com/kauap06/grape" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub (abre em nova aba)" data-i18n-aria-label="githubLabel">
+            <span data-i18n="githubButton">Ver no GitHub</span>
+            <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <figure class="mesh" data-reveal aria-labelledby="mesh-caption">
+        <div class="mesh__stage" aria-hidden="true">
+          <svg class="mesh__lines" viewBox="0 0 480 480" fill="none" focusable="false">
+            <g class="mesh__edges">
+              <path pathLength="1" d="M108 140C183 83 312 74 397 111"/>
+              <path pathLength="1" d="M397 111C451 208 452 300 411 369"/>
+              <path pathLength="1" d="M411 369C330 444 154 445 76 372"/>
+              <path pathLength="1" d="M76 372C28 294 38 208 108 140"/>
+              <path class="mesh__edge--soft" pathLength="1" d="M108 140C164 235 166 315 76 372"/>
+              <path class="mesh__edge--soft" pathLength="1" d="M397 111C326 176 303 268 411 369"/>
+            </g>
+            <g class="mesh__links">
+              <path pathLength="1" d="M181 218L113 151"/>
+              <path pathLength="1" d="M299 218L391 124"/>
+              <path pathLength="1" d="M299 258L404 354"/>
+              <path pathLength="1" d="M181 258L90 356"/>
+              <path pathLength="1" d="M240 282L240 424"/>
+            </g>
+            <path class="mesh__accent" pathLength="1" d="M299 211C329 181 355 151 389 126"/>
+            <circle class="mesh__accent-dot" cx="299" cy="211" r="3"/>
+          </svg>
+
+          <div class="share">
+            <span class="share__eyebrow"></span>
+            <span class="share__title"></span>
+            <span class="share__line share__line--long"></span>
+            <span class="share__line share__line--short"></span>
+            <span class="share__cursor"></span>
+          </div>
+          <span class="peer peer--a"></span>
+          <span class="peer peer--b"><span class="peer__status"></span></span>
+          <span class="peer peer--c"></span>
+          <span class="peer peer--d"></span>
+          <span class="peer peer--e"><span class="peer__ring"></span></span>
+        </div>
+        <figcaption class="mesh__caption" id="mesh-caption">
+          <span class="mesh__caption-rule" aria-hidden="true"></span>
+          <span data-i18n="meshCaption">Conexões ponto a ponto</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="about__intro">
+        <h2 class="about__title" id="about-title" data-i18n="aboutTitle">Feito para grupos pequenos.</h2>
+        <div class="radmin">
+          <img class="radmin__mark" src="assets/radmin.png" alt="" width="48" height="50" loading="lazy" decoding="async">
+          <p class="radmin__text">
+            <span class="radmin__label" data-i18n="radminLabel">Funciona com Radmin VPN</span>
+            <span class="radmin__note" data-i18n="radminNote">Quem está fora da rede local entra pela Radmin VPN.</span>
+          </p>
+        </div>
+      </div>
+      <div class="about__copy">
+        <p data-i18n="aboutP1">O Grape reúne chamadas de voz e vídeo, compartilhamento de tela e chat em uma única sala. O anfitrião abre o aplicativo no próprio computador; os convidados entram pelo navegador, na mesma rede local ou pela Radmin VPN.</p>
+        <p data-i18n="aboutP2">Não há conta nem servidor central de mídia. As conexões são ponto a ponto, e a sala aceita até 10 pessoas. Enquanto o anfitrião mantém o Grape aberto, a sala continua disponível.</p>
+      </div>
+    </section>
+
+    <section class="showcase" id="telas" aria-labelledby="showcase-title">
+      <div class="showcase__head">
+        <h2 class="showcase__title" id="showcase-title" data-i18n="screensTitle" data-reveal>Prévia</h2>
+      </div>
+
+      <figure class="shot" data-reveal>
+        <a class="shot__frame" href="assets/app-criar-sala.png" aria-haspopup="dialog" aria-controls="viewer" aria-label="Ampliar imagem: Crie a sala e convide" data-i18n-aria-label="shotCreateZoom">
+          <img src="assets/app-criar-sala.png" width="1365" height="706" loading="lazy" decoding="async" alt="Tela inicial do Grape com o perfil e o formulário para criar ou entrar em uma sala." data-i18n-alt="shotCreateAlt">
+        </a>
+        <figcaption class="shot__body">
+          <h3 class="shot__title" data-i18n="shotCreateTitle">Crie a sala e convide</h3>
+          <p class="shot__copy" data-i18n="shotCreateCopy">Dê um nome à sala, defina quantas pessoas cabem e crie a sala. Quem receber o código entra pelo navegador, sem criar conta.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="shot shot--flip" data-reveal>
+        <a class="shot__frame" href="assets/app-varias-telas.png" aria-haspopup="dialog" aria-controls="viewer" aria-label="Ampliar imagem: Até quatro telas ao mesmo tempo" data-i18n-aria-label="shotScreensZoom">
+          <img src="assets/app-varias-telas.png" width="1365" height="706" loading="lazy" decoding="async" alt="Chamada do Grape com duas telas compartilhadas lado a lado: um computador com o Grape aberto e um jogo." data-i18n-alt="shotScreensAlt">
+        </a>
+        <figcaption class="shot__body">
+          <h3 class="shot__title" data-i18n="shotScreensTitle">Até quatro telas ao mesmo tempo</h3>
+          <p class="shot__copy" data-i18n="shotScreensCopy">Cada pessoa compartilha a tela inteira ou uma janela. A aba Várias telas mostra tudo lado a lado, sem alternar entre janelas.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="shot" data-reveal>
+        <a class="shot__frame" href="assets/app-sala-participantes.png" aria-haspopup="dialog" aria-controls="viewer" aria-label="Ampliar imagem: Pessoas e chat na mesma janela" data-i18n-aria-label="shotRoomZoom">
+          <img src="assets/app-sala-participantes.png" width="1364" height="701" loading="lazy" decoding="async" alt="Sala do Grape com dois participantes, a lista de pessoas e duas telas compartilhadas." data-i18n-alt="shotRoomAlt">
+        </a>
+        <figcaption class="shot__body">
+          <h3 class="shot__title" data-i18n="shotRoomTitle">Pessoas e chat na mesma janela</h3>
+          <p class="shot__copy" data-i18n="shotRoomCopy">A lista mostra quem está na sala e o que cada um compartilha. O chat fica na aba Bate-papo.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="download" id="baixar" aria-labelledby="download-title">
+      <div class="download__inner">
+        <h2 class="download__title" id="download-title" data-i18n="downloadTitle" data-reveal>Abra a sua sala.</h2>
+        <p class="download__lead" data-i18n="downloadLead" data-reveal data-delay="1">Baixe o Grape.exe e abra a sala no seu computador. Os convidados entram pelo navegador, na mesma rede local ou pela Radmin VPN.</p>
+        <div class="download__actions" data-reveal data-delay="2">
+          <a class="button button--lg" href="https://github.com/kauap06/grape/releases/download/v1.0.7/Grape.exe" download aria-label="Baixar para Windows (Grape 1.0.7)" data-i18n-aria-label="downloadLabel">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10"/><path d="m8 10 4 4 4-4"/><path d="M5 19h14"/></svg>
+            <span data-i18n="downloadButton">Baixar para Windows</span>
+          </a>
+          <p class="download__meta">v1.0.7 · Windows · 457 MB</p>
+        </div>
+        <p class="download__note" data-i18n="downloadNote" data-reveal data-delay="2">Arquivo único, sem instalador. Na primeira execução, o Grape extrai os arquivos e abre sozinho.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer__brand">
+        <a class="footer__brand-link" href="#top" aria-label="Grape, início" data-i18n-aria-label="brandHome">
+          <img src="assets/logo-grape.png" alt="" width="22" height="21">
+          <span>Grape</span>
+        </a>
+        <p class="footer__license" data-i18n="license">Código aberto sob a licença MIT.</p>
+      </div>
+      <div class="footer__meta">
+        <a class="footer__link" href="https://github.com/kauap06/grape" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub (abre em nova aba)" data-i18n-aria-label="githubLabel">
+          <span>GitHub</span>
+          <svg class="footer__arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="footer__copyright">© <span id="year">2026</span> Grape</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Imagem ampliada" tabindex="-1">
+    <img class="viewer__img" id="viewer-image" alt="" width="1365" height="706" decoding="async">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
