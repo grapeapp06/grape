@@ -611,13 +611,6 @@ main:focus {
   letter-spacing: -0.01em;
 }
 
-.radmin__note {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.45;
-  text-wrap: pretty;
-}
-
 .about__copy {
   max-width: 590px;
   padding-top: 1px;
@@ -741,12 +734,8 @@ main:focus {
   text-wrap: balance;
 }
 
-.shot__copy {
-  margin: 14px 0 0;
-  color: var(--muted);
-  font-size: clamp(15px, 1.2vw, 16px);
-  line-height: 1.72;
-  text-wrap: pretty;
+.shot__body {
+  padding-top: 2px;
 }
 
 .download {
@@ -770,15 +759,6 @@ main:focus {
   text-wrap: balance;
 }
 
-.download__lead {
-  max-width: 52ch;
-  margin: 20px auto 0;
-  color: var(--text-2);
-  font-size: clamp(16px, 1.3vw, 17px);
-  line-height: 1.72;
-  text-wrap: pretty;
-}
-
 .download__actions {
   display: flex;
   flex-wrap: wrap;
@@ -794,14 +774,6 @@ main:focus {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.04em;
-}
-
-.download__note {
-  max-width: 54ch;
-  margin: 22px auto 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.65;
 }
 
 .site-footer {
@@ -1017,10 +989,6 @@ main:focus {
     grid-column: 1;
     grid-row: 2;
     max-width: 52ch;
-  }
-
-  .shot__copy {
-    margin-top: 10px;
   }
 }
 
