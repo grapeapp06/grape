@@ -16,7 +16,7 @@
       statement: "Sua sala,\nna sua rede.",
       lead: "O Grape junta chamada de voz e vídeo, compartilhamento de tela e chat em um só lugar. É só abrir o aplicativo no seu computador e chamar a galera: seus convidados entram direto pelo navegador, estando na mesma rede local ou conectados pela Radmin VPN.",
       downloadButton: "Baixar para Windows",
-      downloadLabel: "Baixar para Windows (Grape 1.0.11)",
+      downloadLabel: "Baixar para Windows",
       githubButton: "Ver no GitHub",
       githubLabel: "Ver no GitHub (abre em nova aba)",
       meshCaption: "Conexões ponto a ponto",
@@ -28,15 +28,15 @@
       screensTitle: "Veja o Grape por dentro",
       shotCreateTitle: "Crie sua sala em poucos passos",
       shotCreateCopy: "Na tela inicial, você encontra o seu perfil e as opções para criar uma sala ou entrar em uma. Para abrir a sua, basta escolher um nome, definir o número máximo de participantes e criar. Depois, compartilhe o código com quem você quiser convidar: a pessoa entra pelo navegador, sem precisar criar uma conta.",
-      shotCreateAlt: "Tela inicial do Grape com o perfil e o formulário para criar ou entrar em uma sala.",
+      shotCreateAlt: "Tela inicial do Grape com o perfil, o formulário para criar uma sala e a lista de salas disponíveis na rede.",
       shotCreateZoom: "Ampliar imagem: Crie sua sala em poucos passos",
-      shotCallTitle: "Converse por voz e vídeo com seu grupo",
-      shotCallCopy: "Com a sala aberta pelo anfitrião, os convidados já podem entrar pelo navegador. Durante a chamada, você vê quem está participando e consegue conferir o status do microfone de cada pessoa. E dá para continuar na conversa mesmo com a câmera desligada.",
-      shotCallAlt: "Call do Grape com o anfitrião ethan e chloe, com a câmera desligada e o status dos microfones.",
-      shotCallZoom: "Ampliar imagem: Converse por voz e vídeo com seu grupo",
+      shotCallTitle: "Veja quem está na call e converse pelo chat",
+      shotCallCopy: "Na aba Todos, você vê o grupo inteiro de uma vez, com o status do microfone de cada pessoa e um aviso para quem está com a câmera desligada. O chat fica aberto ao lado, então dá para combinar qualquer coisa com a galera sem sair da chamada.",
+      shotCallAlt: "Aba Todos do Grape com os participantes da sala e o chat aberto ao lado, mostrando o status do microfone de cada pessoa.",
+      shotCallZoom: "Ampliar imagem: Veja quem está na call e converse pelo chat",
       shotTransmissionTitle: "Acompanhe várias telas ao mesmo tempo",
-      shotTransmissionCopy: "Mais de uma pessoa pode compartilhar a tela ao mesmo tempo. Na aba Várias telas, você acompanha as transmissões lado a lado, sem precisar ficar alternando entre elas. No exemplo da imagem, quatro pessoas estão compartilhando de uma só vez.",
-      shotTransmissionAlt: "Aba Várias telas do Grape com quatro pessoas compartilhando a tela ao mesmo tempo: uma janela do Grape, o Bloco de Notas com código e duas janelas do File Explorer com imagens do projeto.",
+      shotTransmissionCopy: "Mais de uma pessoa pode compartilhar a tela ao mesmo tempo, e a aba Várias telas reúne todas elas lado a lado. Dá para acompanhar quem está jogando, o Explorador de Arquivos de outra pessoa e até um editor de código, sem precisar ficar alternando entre as transmissões.",
+      shotTransmissionAlt: "Aba Várias telas do Grape com quatro pessoas transmitindo ao mesmo tempo: um jogo, o Explorador de Arquivos, um editor de código e outra pessoa acompanhando várias telas.",
       shotTransmissionZoom: "Ampliar imagem: Acompanhe várias telas ao mesmo tempo",
       downloadTitle: "Pronto para criar sua sala?",
       downloadLead: "Baixe o instalador, abra o Grape no seu computador e convide seu grupo. Os convidados entram pelo navegador, na mesma rede local ou pela Radmin VPN, sem precisar criar uma conta.",
@@ -57,7 +57,7 @@
       statement: "Your room,\non your network.",
       lead: "Grape brings voice and video calls, screen sharing and chat together in one place. Just open the app on your computer and invite your friends: your guests join right from their browser, whether they are on the same local network or connected through Radmin VPN.",
       downloadButton: "Download for Windows",
-      downloadLabel: "Download for Windows (Grape 1.0.11)",
+      downloadLabel: "Download for Windows",
       githubButton: "View on GitHub",
       githubLabel: "View on GitHub (opens in a new tab)",
       meshCaption: "Peer-to-peer connections",
@@ -69,15 +69,15 @@
       screensTitle: "Take a look inside Grape",
       shotCreateTitle: "Set up your room in a few steps",
       shotCreateCopy: "On the home screen, you’ll find your profile and the options to create or join a room. To open your own, just pick a name, set the maximum number of participants and create it. Then share the code with whoever you want to invite: they join from their browser, no account needed.",
-      shotCreateAlt: "Grape home screen with a profile and the form to create or join a room.",
+      shotCreateAlt: "Grape home screen with a profile, the form to create a room, and the list of rooms available on the network.",
       shotCreateZoom: "Expand image: Set up your room in a few steps",
-      shotCallTitle: "Talk to your group over voice and video",
-      shotCallCopy: "Once the host has opened the room, guests can join from their browser. During the call, you can see who is taking part and check each person’s microphone status. And you can stay in the conversation even with your camera off.",
-      shotCallAlt: "Grape call with host ethan and chloe, camera off and microphone status visible.",
-      shotCallZoom: "Expand image: Talk to your group over voice and video",
+      shotCallTitle: "See who's on the call and chat alongside it",
+      shotCallCopy: "The Everyone tab shows the whole group at a glance, with each person’s microphone status and a clear marker for anyone with their camera off. The chat stays open right beside it, so you can sort out details without leaving the call.",
+      shotCallAlt: "Grape's Everyone tab with the room's participants and the chat panel open beside them, showing each person's microphone status.",
+      shotCallZoom: "Expand image: See who's on the call and chat alongside it",
       shotTransmissionTitle: "Follow several screens at once",
-      shotTransmissionCopy: "More than one person can share their screen at the same time. In the multi-screen tab, you can follow the streams side by side, without having to keep switching between them. In the example shown, four people are sharing at once.",
-      shotTransmissionAlt: "Grape multi-screen tab with four people sharing at once: a Grape room window, Notepad with code, and two File Explorer windows showing project images.",
+      shotTransmissionCopy: "More than one person can share their screen at the same time, and the multi-screen tab lines them all up side by side. You can watch someone's game, another person's code, and a file explorer window all at once, without switching between tabs.",
+      shotTransmissionAlt: "Grape's multi-screen tab with four people streaming at once: a game, File Explorer, a code editor, and someone else following several screens.",
       shotTransmissionZoom: "Expand image: Follow several screens at once",
       downloadTitle: "Ready to create your room?",
       downloadLead: "Download the installer, open Grape on your computer and invite your group. Guests join from a browser on the same local network or through Radmin VPN, no account needed.",
@@ -448,6 +448,59 @@
       });
     });
   }
+
+  const GITHUB_REPO = "kauap06/grape";
+  const downloadLinks = Array.from(document.querySelectorAll("[data-download]"));
+  const downloadMeta = document.querySelector("[data-download-meta]");
+
+  function formatSize(bytes) {
+    if (!bytes && bytes !== 0) return null;
+    const mb = bytes / (1024 * 1024);
+    return (mb >= 100 ? Math.round(mb) : Math.round(mb * 10) / 10) + " MB";
+  }
+
+  function pickAsset(assets) {
+    if (!Array.isArray(assets) || !assets.length) return null;
+    return (
+      assets.find((asset) => /\.exe$/i.test(asset.name || "")) ||
+      assets.find((asset) => /setup|installer/i.test(asset.name || "")) ||
+      assets[0]
+    );
+  }
+
+  async function syncLatestRelease() {
+    if (!downloadLinks.length && !downloadMeta) return;
+
+    try {
+      const response = await fetch(
+        "https://api.github.com/repos/" + GITHUB_REPO + "/releases/latest",
+        { headers: { Accept: "application/vnd.github+json" } }
+      );
+      if (!response.ok) return;
+
+      const release = await response.json();
+      const version = release.tag_name || release.name;
+      const asset = pickAsset(release.assets);
+      const downloadUrl = (asset && asset.browser_download_url) || release.html_url;
+      const size = asset ? formatSize(asset.size) : null;
+
+      if (downloadUrl) {
+        downloadLinks.forEach((link) => {
+          link.href = downloadUrl;
+        });
+      }
+
+      if (downloadMeta && version) {
+        const parts = [version, "Windows"];
+        if (size) parts.push(size);
+        downloadMeta.textContent = parts.join(" · ");
+      }
+    } catch (error) {
+      // Offline, rate-limited, or blocked: the static fallback already in the page stays as-is.
+    }
+  }
+
+  syncLatestRelease();
 
   document.documentElement.classList.add("site-ready");
 })();
